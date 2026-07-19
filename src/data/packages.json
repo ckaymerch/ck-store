@@ -1,0 +1,54 @@
+[
+  {
+    "id": "pkg-001",
+    "title": "Starter Merch Bundle",
+    "description": "Three handpicked essentials to kickstart a fresh look — denim jacket vibes, a statement accessory, and everyday polish. Save more than buying separately.",
+    "price": 89,
+    "compareAtPrice": 124,
+    "images": [
+      "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+    ],
+    "productIds": ["ck-001", "ck-002", "ck-009"],
+    "featured": true,
+    "stock": 1
+  },
+  {
+    "id": "pkg-002",
+    "title": "Curated Outfit Pack",
+    "description": "A complete ready-to-wear combo: statement outerwear, cozy knit, and wide-leg bottoms styled to work together. One pack, endless compliments.",
+    "price": 99,
+    "compareAtPrice": 147,
+    "images": [
+      "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80"
+    ],
+    "productIds": ["ck-001", "ck-005", "ck-010"],
+    "featured": true,
+    "stock": 1
+  },
+  {
+    "id": "pkg-003",
+    "title": "Accessories Edit",
+    "description": "Elevate any look with this trio: gold chain, silk scarf energy, and sleek sunglasses. Small pieces, big impact.",
+    "price": 58,
+    "compareAtPrice": 90,
+    "images": [
+      "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80"
+    ],
+    "productIds": ["ck-002", "ck-006", "ck-009"],
+    "featured": true,
+    "stock": 1
+  },
+  {
+    "id": "pkg-004",
+    "title": "Home & Desk Finds",
+    "description": "Refresh your space with ceramic planters and a brass desk clock — curated for a calm, elevated desk setup.",
+    "price": 69,
+    "compareAtPrice": 100,
+    "images": [
+      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80"
+    ],
+    "productIds": ["ck-008", "ck-011"],
+    "featured": false,
+    "stock": 1
+  }
+]

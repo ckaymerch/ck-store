@@ -1,0 +1,213 @@
+[
+  {
+    "id": "ck-001",
+    "title": "Vintage Denim Jacket",
+    "description": "Classic medium-wash denim jacket with subtle fading. Perfect layering piece with a timeless silhouette. Handpicked for quality and character.",
+    "price": 48,
+    "compareAtPrice": 75,
+    "category": "Clothing",
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&q=80",
+      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=800&q=80"
+    ],
+    "stock": 1,
+    "condition": "Excellent",
+    "tags": ["denim", "jacket", "vintage", "outerwear"],
+    "featured": true,
+    "createdAt": "2026-03-01T10:00:00Z",
+    "updatedAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "ck-002",
+    "title": "Gold Chain Necklace",
+    "description": "Elegant gold-tone chain necklace. Lightweight and versatile — dresses up any look. Carefully inspected and polished.",
+    "price": 22,
+    "compareAtPrice": 45,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&q=80"
+    ],
+    "stock": 2,
+    "condition": "Like New",
+    "tags": ["jewelry", "necklace", "gold", "accessories"],
+    "featured": true,
+    "createdAt": "2026-03-02T10:00:00Z",
+    "updatedAt": "2026-03-02T10:00:00Z"
+  },
+  {
+    "id": "ck-003",
+    "title": "Retro Polaroid Camera",
+    "description": "Iconic vintage-style instant camera in working condition. A collectible piece that still captures moments the analog way.",
+    "price": 65,
+    "compareAtPrice": 120,
+    "category": "Collectibles",
+    "images": [
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=800&q=80"
+    ],
+    "stock": 1,
+    "condition": "Good",
+    "tags": ["camera", "retro", "collectible", "vintage"],
+    "featured": true,
+    "createdAt": "2026-03-03T10:00:00Z",
+    "updatedAt": "2026-03-03T10:00:00Z"
+  },
+  {
+    "id": "ck-004",
+    "title": "Leather Crossbody Bag",
+    "description": "Soft genuine leather crossbody with adjustable strap. Compact but roomy enough for essentials. Beautiful natural patina.",
+    "price": 54,
+    "compareAtPrice": 95,
+    "category": "Bags",
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80"
+    ],
+    "stock": 1,
+    "condition": "Excellent",
+    "tags": ["bag", "leather", "crossbody", "accessories"],
+    "featured": true,
+    "createdAt": "2026-03-04T10:00:00Z",
+    "updatedAt": "2026-03-04T10:00:00Z"
+  },
+  {
+    "id": "ck-005",
+    "title": "Oversized Knit Sweater",
+    "description": "Cozy cream-colored oversized knit. Soft acrylic blend, perfect for cooler days. Minimal pilling, gently pre-loved.",
+    "price": 32,
+    "compareAtPrice": 58,
+    "category": "Clothing",
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80"
+    ],
+    "stock": 2,
+    "condition": "Like New",
+    "tags": ["sweater", "knit", "cozy", "neutral"],
+    "size": "XL",
+    "modelWearing": "Oversized fit on most body types.",
+    "isNewArrival": true,
+    "featured": false,
+    "createdAt": "2026-03-05T10:00:00Z",
+    "updatedAt": "2026-03-05T10:00:00Z"
+  },
+  {
+    "id": "ck-006",
+    "title": "Vintage Silk Scarf",
+    "description": "Luxurious silk scarf with a bold abstract print. Adds instant color and polish to any outfit.",
+    "price": 28,
+    "compareAtPrice": 60,
+    "category": "Vintage",
+    "images": [
+      "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=800&q=80"
+    ],
+    "stock": 1,
+    "condition": "Excellent",
+    "tags": ["scarf", "silk", "vintage", "accessories"],
+    "featured": false,
+    "createdAt": "2026-03-06T10:00:00Z",
+    "updatedAt": "2026-03-06T10:00:00Z"
+  },
+  {
+    "id": "ck-007",
+    "title": "Classic White Sneakers",
+    "description": "Clean white leather sneakers with minimal wear. A wardrobe staple that pairs with everything.",
+    "price": 38,
+    "compareAtPrice": 80,
+    "category": "Shoes",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80"
+    ],
+    "stock": 1,
+    "condition": "Good",
+    "tags": ["sneakers", "shoes", "white", "casual"],
+    "featured": false,
+    "createdAt": "2026-03-07T10:00:00Z",
+    "updatedAt": "2026-03-07T10:00:00Z"
+  },
+  {
+    "id": "ck-008",
+    "title": "Ceramic Planter Set",
+    "description": "Set of three hand-glazed ceramic planters in earthy tones. Perfect for succulents or small plants.",
+    "price": 36,
+    "compareAtPrice": 55,
+    "category": "Home",
+    "images": [
+      "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=800&q=80"
+    ],
+    "stock": 3,
+    "condition": "Like New",
+    "tags": ["home", "planter", "ceramic", "decor"],
+    "featured": false,
+    "createdAt": "2026-03-08T10:00:00Z",
+    "updatedAt": "2026-03-08T10:00:00Z"
+  },
+  {
+    "id": "ck-009",
+    "title": "Aviator Sunglasses",
+    "description": "Timeless aviator frames with UV protection. Lightweight metal frame, barely used.",
+    "price": 18,
+    "compareAtPrice": 40,
+    "category": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&q=80"
+    ],
+    "stock": 2,
+    "condition": "Like New",
+    "tags": ["sunglasses", "aviator", "accessories"],
+    "featured": false,
+    "createdAt": "2026-03-09T10:00:00Z",
+    "updatedAt": "2026-03-09T10:00:00Z"
+  },
+  {
+    "id": "ck-010",
+    "title": "Corduroy Wide-Leg Pants",
+    "description": "Warm brown corduroy pants with a wide-leg cut. Soft hand-feel and excellent structure.",
+    "price": 42,
+    "compareAtPrice": 70,
+    "category": "Clothing",
+    "images": [
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80"
+    ],
+    "stock": 1,
+    "condition": "Excellent",
+    "tags": ["pants", "corduroy", "wide-leg", "bottoms"],
+    "size": "L",
+    "modelWearing": "Wide-leg silhouette. Size L.",
+    "isNewArrival": true,
+    "featured": true,
+    "createdAt": "2026-03-10T10:00:00Z",
+    "updatedAt": "2026-03-10T10:00:00Z"
+  },
+  {
+    "id": "ck-011",
+    "title": "Brass Desk Clock",
+    "description": "Elegant brass desk clock with a quiet quartz movement. Mid-century inspired design for any workspace.",
+    "price": 44,
+    "compareAtPrice": 85,
+    "category": "Collectibles",
+    "images": [
+      "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=800&q=80"
+    ],
+    "stock": 1,
+    "condition": "Good",
+    "tags": ["clock", "brass", "desk", "collectible"],
+    "featured": false,
+    "createdAt": "2026-03-11T10:00:00Z",
+    "updatedAt": "2026-03-11T10:00:00Z"
+  },
+  {
+    "id": "ck-012",
+    "title": "Linen Button-Down Shirt",
+    "description": "Breathable natural linen shirt in soft sand. Slightly oversized fit, ideal for warm weather layering.",
+    "price": 34,
+    "compareAtPrice": 62,
+    "category": "Clothing",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=800&q=80"
+    ],
+    "stock": 2,
+    "condition": "Excellent",
+    "tags": ["shirt", "linen", "button-down", "neutral"],
+    "featured": false,
+    "createdAt": "2026-03-12T10:00:00Z",
+    "updatedAt": "2026-03-12T10:00:00Z"
+  }
+]

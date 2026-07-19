@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+  --accent-teal: #00ffcc;
+  --accent-purple: #9b4dff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  min-height: 100vh;
+}
+
+/* High-contrast focus for accessibility */
+:focus-visible {
+  outline: 2px solid #00ffcc;
+  outline-offset: 3px;
+}
+
+/* Custom selection */
+::selection {
+  background: #00ffcc;
+  color: #000000;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-ck-teal px-6 py-3 text-sm font-bold uppercase tracking-wide text-ck-black transition-all duration-200 hover:scale-[1.03] hover:shadow-[0_0_24px_rgba(0,255,204,0.45)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:scale-100;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-ck-black bg-transparent px-6 py-3 text-sm font-bold uppercase tracking-wide text-ck-black transition-all duration-200 hover:bg-ck-black hover:text-ck-white active:scale-[0.98];
+  }
+
+  .btn-purple {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-ck-purple px-6 py-3 text-sm font-bold uppercase tracking-wide text-ck-white transition-all duration-200 hover:scale-[1.03] hover:shadow-[0_0_24px_rgba(155,77,255,0.45)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-ghost-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-ck-white bg-transparent px-6 py-3 text-sm font-bold uppercase tracking-wide text-ck-white transition-all duration-200 hover:bg-ck-white hover:text-ck-black;
+  }
+
+  .section-white {
+    @apply bg-ck-white text-ck-black;
+  }
+
+  .section-black {
+    @apply bg-ck-black text-ck-white;
+  }
+
+  .container-ck {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .card-product {
+    @apply relative flex flex-col overflow-hidden rounded-2xl border border-ck-gray-200 bg-ck-white transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+
+  .input-ck {
+    @apply w-full rounded-xl border border-ck-gray-200 bg-ck-white px-4 py-3 text-ck-black placeholder:text-ck-gray-400 transition focus:border-ck-teal focus:outline-none focus:ring-2 focus:ring-ck-teal/30;
+  }
+
+  .badge-accent {
+    @apply inline-flex items-center rounded-full bg-ck-teal px-2.5 py-0.5 text-xs font-bold uppercase tracking-wide text-ck-black;
+  }
+
+  /* Smooth cart drawer / banner motion */
+  .drawer-enter {
+    @apply translate-x-0 transition-transform duration-300 ease-out;
+  }
+}
+
+/* Subtle page load animation helpers */
+.animate-stagger > * {
+  opacity: 0;
+  animation: slideUp 0.5s ease-out forwards;
+}
+.animate-stagger > *:nth-child(1) {
+  animation-delay: 0.05s;
+}
+.animate-stagger > *:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.animate-stagger > *:nth-child(3) {
+  animation-delay: 0.15s;
+}
+.animate-stagger > *:nth-child(4) {
+  animation-delay: 0.2s;
+}
+.animate-stagger > *:nth-child(5) {
+  animation-delay: 0.25s;
+}
+.animate-stagger > *:nth-child(6) {
+  animation-delay: 0.3s;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hide scrollbar utility for mobile filter chips */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
